@@ -2,7 +2,7 @@
 
 This is a small WPF demonstration app for controlling the Supertone Clear VST2 filter in OBS through OBS WebSocket.
 
-![Video of the application modifying settings](https://raw.githubusercontent.com/Teravus/OBSWebsocketVSTClearDemo/main/OBSWebsocketVSTClearDemo/asset/Clear_Automation_demo.gif)
+![Example image of the app running](https://github.com/Teravus/OBSWebsocketVSTClearDemo/blob/main/asset/Clear_Automation_demo.gif)
 
 The purpose is not to be a polished audio tool. It is a reference implementation that shows how to:
 
